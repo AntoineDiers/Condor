@@ -1,0 +1,9 @@
+[submodule "software/deps/OneOf"]
+	path = software/deps/OneOf
+	url = https://github.com/AntoineDiers/OneOf.git
+[submodule "software/backend/deps/cpp-httplib"]
+	path = software/backend/deps/cpp-httplib
+	url = https://github.com/yhirose/cpp-httplib.git
+[submodule "software/backend/deps/json"]
+	path = software/backend/deps/json
+	url = https://github.com/nlohmann/json.git

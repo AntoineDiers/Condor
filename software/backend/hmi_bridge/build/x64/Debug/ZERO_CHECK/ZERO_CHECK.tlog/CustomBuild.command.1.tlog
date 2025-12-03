@@ -1,0 +1,10 @@
+^C:\USERS\ANTOI\DOCUMENTS\CODE\CONDOR\SOFTWARE\BACKEND\HMI_BRIDGE\BUILD\CMAKEFILES\2F11D1CAD84A9C2559DB7EB5639F6908\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/antoi/Documents/code/Condor/software/backend/hmi_bridge -BC:/Users/antoi/Documents/code/Condor/software/backend/hmi_bridge/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/antoi/Documents/code/Condor/software/backend/hmi_bridge/build/hmi_bridge.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

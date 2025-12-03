@@ -1,0 +1,3 @@
+C:/Users/antoi/Documents/code/Condor/software/backend/video_server/build/CMakeFiles/video_server.dir
+C:/Users/antoi/Documents/code/Condor/software/backend/video_server/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/antoi/Documents/code/Condor/software/backend/video_server/build/CMakeFiles/ZERO_CHECK.dir
